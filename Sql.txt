@@ -1,0 +1,23 @@
+Here are 6 fundamental SQL queries covering Create, Read, Update, Delete (CRUD), plus Joins and Aggregation.
+
+1. SELECT (Retrieve Data)
+--> Fetches specific data from a database based on conditions
+--> It is the most common command used to view data
+
+2. INSERT (Add Data)
+--> Adds a new single record or row into a table
+
+3. UPDATE (Modify Data)
+--> Modifies the existing data in the table
+--> Warning: Always use a WHERE clause, otherwise it will update every row
+
+4. DELETE (Remove Data)
+--> Removes specific records from a table permanently
+
+5. JOIN (Combine Tables)
+--> Combines rows from two or more tables based on a related column (like an ID)
+--> It allows you to query data that is spread across multiple tables
+
+6. GROUP BY (Aggregate Data)
+--> Groups rows that have the same values into summary rows
+--> Used often with functions like COUNT, MAX, MIN, or SUM
