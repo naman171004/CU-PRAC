@@ -1,0 +1,24 @@
+Checkout --> It refers to the process of switching between different versions of a target entity (files, commits, or branches)
+--> It updates the files in your working directory to match the version stored in that branch or commit
+
+Reset --> It refers to moving the current branch pointer backward in history to a specific commit
+--> It is used to "undo" changes locally by rewriting history (like it never happened)
+
+There are three main types of reset --
+
+Soft Reset --> It moves the pointer back but keeps your changes "staged" (ready to commit)
+--> Useful if you want to fix the last commit message or squash commits
+
+Hard Reset -> It moves the pointer back and destroys all changes in the working directory
+-> It is a destructive command used when you want to trash current work and go back cleanly
+
+Revert --> It refers to creating a new commit that does the exact opposite of a previous commit
+--> Instead of deleting history (like Reset), it adds a new history entry that cancels out the changes
+--> It is safe for public branches because it doesn't rewrite the past
+
+Quick Commands
+Switch branch: git checkout <branch_name>
+
+Undo changes (keep history): git revert <commit_hash>
+
+Undo changes (erase history): git reset --hard <commit_hash>
