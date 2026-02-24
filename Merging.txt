@@ -1,0 +1,17 @@
+Merging --> It refers to the process of taking the changes from one branch (like a feature) and combining them into another (like main)
+--> It integrates the new work into the stable code history
+
+There are two main types of merge --
+
+Fast-Forward Merge --> This happens when the main branch has not changed since you started your work
+--> Git simply moves the pointer forward to your latest commit without creating a new merge commit
+
+Three-Way Merge -> This happens when both the main branch and your feature branch have new, separate changes
+-> Git creates a brand new "merge commit" to tie the two histories together
+
+Quick Commands
+Switch to receiver branch: git checkout main
+
+Merge specific branch: git merge <branch_name>
+
+Stop merge (if stuck): git merge --abort
