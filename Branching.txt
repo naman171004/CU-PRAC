@@ -1,0 +1,21 @@
+Branching --> It refers to the process of creating a new branch to work upon 
+	  --> It allows us to diverge from main branch and work without messing the existing code
+
+There are four types of branch --
+1. Main Branch --> It is main line or branch which consists of the stable code by which the software can be run or installed
+		--> It contains stable code for the software
+
+2. Feature Branch -> If anyone wants to add any feature to the main software and he tries to do in the main branch any error in the branch will cause the error in main brnch and will affect the original codee
+		  -> So in order to prevent any error in the main branch we create a separate branch known as feature branch where one can try out creating features and test it
+
+3. Release Branch -> When the feature gets completed we merge it with main and release a new stable version for usage
+
+4. HotFix Branch  -> When a user face issue while using the software then we create a unique or separate branch to solve that issue for the user
+		  -> It is a volatile branch once the issue is solved we delete it
+
+Quick Commands
+Create a branch: git branch <name>
+
+Switch to a branch: git checkout <name>
+
+Create & Switch (shortcut): git checkout -b <name> 
